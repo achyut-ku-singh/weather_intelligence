@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  # Production build (served with Nginx)
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    container_name: weather-app-prod
+
+  # Development mode (with hot-reloading)
+  dev:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - .:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
+    command: sh -c "npm install && npm run dev"
+    environment:
+      - NODE_ENV=development
+    container_name: weather-app-dev

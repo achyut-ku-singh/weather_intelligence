@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A smart weather app with 7-day forecast and actionable recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/dd974de8-8fd4-494a-8496-a01cb
 3. Run the app:
    `npm run dev`
 # weather_intelligence
+# weather_intelligence
